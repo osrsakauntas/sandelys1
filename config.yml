@@ -1,0 +1,28 @@
+schedule:
+  day: SATURDAY
+  time: '19:00'
+  timezone: Europe/Vilnius
+capture:
+  duration-seconds: 180
+warehouse:
+  world: ''
+  pos1:
+    x: 0
+    y: 0
+    z: 0
+  pos2:
+    x: 0
+    y: 0
+    z: 0
+crystal-protection:
+  world: ''
+  pos1:
+    x: 0
+    y: 0
+    z: 0
+  pos2:
+    x: 0
+    y: 0
+    z: 0
+rewards: []
+last-winner: ''
