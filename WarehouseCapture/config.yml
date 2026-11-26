@@ -1,0 +1,86 @@
+schedule:
+  day: SATURDAY
+  time: '19:00'
+  timezone: Europe/Vilnius
+capture:
+  duration-seconds: 180
+rewards:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4903
+  id: minecraft:heavy_core
+  count: 1
+  components:
+    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rasė:
+      ",underlined:0b},{color:"white",italic:0b,text:"Faelvarai"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Plėtimas:
+      ",underlined:0b},{color:"green",italic:0b,text:"10 chunk į visas puses"}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Panaudok
+      dešiniuoju pelės mygtuku.",underlined:0b}],text:""}]'
+    minecraft:tooltip_display: '{hidden_components:["minecraft:banner_patterns","minecraft:instrument","minecraft:jukebox_playable","minecraft:map_id","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:charged_projectiles","minecraft:block_state","minecraft:fireworks","minecraft:pot_decorations","minecraft:potion_contents","minecraft:container","minecraft:bees","minecraft:painting/variant","minecraft:firework_explosion","minecraft:container_loot","minecraft:written_book_content","minecraft:bundle_contents"]}'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rasės
+      teritorijos plėtiklis ",underlined:0b},{color:"gray",italic:0b,text:"(Faelvarai)"}],text:""}'
+    minecraft:custom_data: '{PublicBukkitValues:{"raceborderprogression:border_expansion":1b,"raceborderprogression:border_expansion_chunks":10}}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4903
+  id: minecraft:heavy_core
+  count: 1
+  components:
+    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rasė:
+      ",underlined:0b},{color:"white",italic:0b,text:"Faelvarai"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Plėtimas:
+      ",underlined:0b},{color:"green",italic:0b,text:"1 chunk į visas puses"}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Panaudok
+      dešiniuoju pelės mygtuku.",underlined:0b}],text:""}]'
+    minecraft:tooltip_display: '{hidden_components:["minecraft:banner_patterns","minecraft:instrument","minecraft:jukebox_playable","minecraft:map_id","minecraft:tropical_fish/pattern","minecraft:block_entity_data","minecraft:charged_projectiles","minecraft:block_state","minecraft:fireworks","minecraft:pot_decorations","minecraft:potion_contents","minecraft:container","minecraft:bees","minecraft:painting/variant","minecraft:firework_explosion","minecraft:container_loot","minecraft:written_book_content","minecraft:bundle_contents"]}'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Rasės
+      teritorijos plėtiklis ",underlined:0b},{color:"gray",italic:0b,text:"(Faelvarai)"}],text:""}'
+    minecraft:custom_data: '{PublicBukkitValues:{"raceborderprogression:border_expansion":1b,"raceborderprogression:border_expansion_chunks":1}}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4903
+  id: minecraft:paper
+  count: 1
+  components:
+    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"ĮPRASTAS
+      ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"gray",italic:0b,text:"Įrankiai"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Geležinio
+      kirvio gamybos brėžinys.",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Spustelėk
+      dešiniuoju pelės mygtuku, kad išmoktum receptą.",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Receptas
+      atrakinamas visam laikui.",underlined:0b}],text:""}]'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Iron
+      Axe",underlined:0b}],text:""}'
+    minecraft:custom_data: '{PublicBukkitValues:{"lostknowledge:item_id":"iron_axe","lostknowledge:item_type":"blueprint"}}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4903
+  id: minecraft:paper
+  count: 1
+  components:
+    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"ĮPRASTAS
+      ",underlined:0b},{color:"dark_gray",italic:0b,text:"• "},{color:"gray",italic:0b,text:"Šarvai
+      ir ginklai"}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Geležinio
+      kardo gamybos brėžinys.",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Spustelėk
+      dešiniuoju pelės mygtuku, kad išmoktum receptą.",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Receptas
+      atrakinamas visam laikui.",underlined:0b}],text:""}]'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Iron
+      Sword",underlined:0b}],text:""}'
+    minecraft:custom_data: '{PublicBukkitValues:{"lostknowledge:item_id":"iron_sword","lostknowledge:item_type":"blueprint"}}'
+  schema_version: 1
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4903
+  id: minecraft:amethyst_shard
+  count: 2
+  components:
+    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Prarastų
+      žinių tyrimų fragmentas.",underlined:0b}],text:""}]'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Tyrimų
+      mainų fragmentas",underlined:0b}],text:""}'
+    minecraft:custom_data: '{PublicBukkitValues:{"lostknowledge:item_id":"trade_token","lostknowledge:item_type":"fragment"}}'
+  schema_version: 1
+last-winner: Faelvarai
+warehouse:
+  world: world
+  pos1:
+    x: -3307
+    y: 64
+    z: -3501
+  pos2:
+    x: -3298
+    y: 64
+    z: -3508
